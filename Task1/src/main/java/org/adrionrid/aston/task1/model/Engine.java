@@ -1,4 +1,4 @@
-package org.adrionrid.aston.task;
+package org.adrionrid.aston.task1.model;
 
 public class Engine {
     private int horsepower;

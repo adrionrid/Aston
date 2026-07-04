@@ -1,7 +1,9 @@
-package org.adrionrid.aston.task;
+package org.adrionrid.aston.task1;
 
-public class Task {
+import org.adrionrid.aston.task1.model.Car;
+import org.adrionrid.aston.task1.model.Engine;
 
+public class Task1 {
     public static void main(String[] args) {
         var horsepower = 200;
         var engine = new Engine(horsepower);
