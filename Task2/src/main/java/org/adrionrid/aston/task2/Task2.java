@@ -2,7 +2,6 @@ package org.adrionrid.aston.task2;
 
 import java.util.List;
 
-import org.adrionrid.aston.task2.comparator.BookPagesComparator;
 import org.adrionrid.aston.task2.model.Book;
 import org.adrionrid.aston.task2.model.Student;
 import org.adrionrid.aston.task2.parser.CsvParsingStrategy;
@@ -33,7 +32,7 @@ public class Task2 {
                 .flatMap(List::stream)
                 .distinct()
                 .filter(book -> book.getYear() > 2000)
-                .sorted(new BookPagesComparator())
+                .sorted((b1, b2) -> Integer.compare(b1.getPages(), b2.getPages()))
                 .limit(3)
                 .map(Book::getYear)
                 .findFirst()
